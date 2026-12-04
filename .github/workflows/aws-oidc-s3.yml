@@ -17,7 +17,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-            - name: Inspect OIDC Claims
+      - name: Inspect OIDC Claims
         shell: bash
         run: |
           TOKEN=$(curl -sS \
